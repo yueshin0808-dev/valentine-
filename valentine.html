@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Will You Be My Valentine?</title>
+<style>
+    body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: Arial, sans-serif;
+        background: #0b1a3d;
+        color: white;
+    }
+
+    h1 {
+        margin-bottom: 30px;
+    }
+
+    .buttons {
+        position: relative;
+    }
+
+    button {
+        font-size: 1.5em;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    #yes {
+        background-color: #4caf50;
+        color: white;
+        margin-right: 10px;
+    }
+
+    #no {
+        background-color: #f44336;
+        color: white;
+        position: absolute;
+    }
+
+    #message {
+        margin-top: 20px;
+        color: #ffb3b3;
+        display: none;
+    }
+</style>
+</head>
+<body>
+
+<h1>WILL YOU BE MY VALENTINE 💛</h1>
+
+<div class="buttons">
+    <button id="yes" onclick="yesClicked()">Yes</button>
+    <button id="no" onmouseover="moveNo()">No</button>
+</div>
+
+<p id="message">I will be very very very sad…</p>
+
+<script>
+function moveNo() {
+    const no = document.getElementById("no");
+    const x = Math.random() * 300 - 150;
+    const y = Math.random() * 200 - 100;
+    no.style.transform = `translate(${x}px, ${y}px)`;
+    document.getElementById("message").style.display = "block";
+}
+
+function yesClicked() {
+    alert("YAY 💖 HAPPY VALENTINE'S DAY!");
+}
+</script>
+
+</body>
+</html>
